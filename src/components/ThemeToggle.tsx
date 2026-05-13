@@ -4,7 +4,7 @@ import * as React from "react"
 import { Moon, Sun } from "lucide-react"
 import { useTheme } from "next-themes"
 
-import { cn } from "@/lib/utils"
+import { cn } from "@/features/utils"
 
 export function ThemeToggle({ className }: { className?: string }) {
     const { setTheme, theme } = useTheme()
