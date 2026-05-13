@@ -1,0 +1,169 @@
+@import "tailwindcss";
+
+
+@theme inline {
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+  --font-bebo: var(--font-bebo);
+  /* colors */
+  /* bg */
+  --color-bg-dark: var(--bg-dark);
+  --color-bg-light: var(--bg-light);
+  --color-bg-surface: var(--bg-surface);
+  --color-hover: var(--hover);
+  --color-bg-active: var(--bg-active);
+
+  /* Borders */
+  --color-border: var(--border);
+  --color-border-hover: var(--border-hover);
+  --color-border-active: var(--border-active);
+
+  /* buttons */
+  --color-button-bg: var(--button-bg);
+  --color-button-text: var(--button-text);
+
+  /* text */
+  --color-text-muted: var(--text-muted);
+  --color-text-main: var(--text-main);
+
+  --color-title-color: var(--title-color);
+}
+
+
+
+
+
+:root,
+:root.dark {
+  --color-1: #050607;
+  --color-2: #0b0d10;
+  --color-3: #121418;
+  --color-4: #1a1d22;
+  --color-5: #22262c;
+  --color-6: #2b3037;
+  --color-7: #353b43;
+  --color-8: #404751;
+  --color-9: #5a6370;
+  --color-10: #737d8a;
+  --color-11: #a6afbb;
+  --color-12: #e6ebf2;
+
+
+  --bg-dark: var(--color-1);
+  --bg-light: var(--color-2);
+  --bg-surface: var(--color-3);
+  --hover: var(--color-4);
+  --bg-active: var(--color-5);
+
+  /* Borders */
+  --border: var(--color-6);
+  --border-hover: var(--color-7);
+  --border-active: var(--color-8);
+
+  /* buttons */
+  --button-bg: var(--color-5);
+  --button-text: var(--color-12);
+
+  /* text */
+  --text-muted: var(--color-11);
+  --text-main: var(--color-12);
+
+  --title-color: var(--color-12);
+}
+
+
+
+:root.light {
+  --color-1: #f2f5f8;
+  --color-2: #e6ebf2;
+  --color-3: #d9dfe7;
+  --color-4: #cdd5df;
+  --color-5: #c1cad6;
+  --color-6: #b4bfcd;
+  --color-7: #a6b2c2;
+  --color-8: #97a5b7;
+  --color-9: #7f8fa3;
+  --color-10: #6b7b90;
+  --color-11: #4f5d70;
+  --color-12: #2f3947;
+
+  --bg-dark: var(--color-2);
+  --bg-light: var(--color-1);
+  --bg-surface: var(--color-3);
+  --hover: var(--color-4);
+  --bg-active: var(--color-5);
+
+  /* Borders */
+  --border: var(--color-6);
+  --border-hover: var(--color-7);
+  --border-active: var(--color-8);
+
+  /* buttons */
+  --button-bg: var(--color-7);
+  --button-text: var(--color-12);
+
+  /* text */
+  --text-muted: var(--color-11);
+  --text-main: var(--color-12);
+  --title-color: var(--color-11);
+}
+
+
+
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  /* background: var(--color-surface); */
+  background: var(--color-bg-dark);
+  color: var(--color-text-muted);
+  font-family: Arial, Helvetica, sans-serif;
+  overflow-x: hidden;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: var(--font-bebo);
+  font-weight: 400;
+  /* color: var(--color-12) */
+}
+
+h1 {
+  font-weight: 700;
+}
+
+@keyframes blob {
+  0% {
+    transform: translate(0px, 0px) scale(1);
+  }
+
+  33% {
+    transform: translate(30px, -50px) scale(1.1);
+  }
+
+  66% {
+    transform: translate(-20px, 20px) scale(0.9);
+  }
+
+  100% {
+    transform: translate(0px, 0px) scale(1);
+  }
+}
+
+.animate-blob {
+  animation: blob 7s infinite;
+}
+
+.animation-delay-2000 {
+  animation-delay: 2s;
+}
+
+.animation-delay-4000 {
+  animation-delay: 4s;
+}
